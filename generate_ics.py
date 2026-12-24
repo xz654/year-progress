@@ -55,4 +55,3 @@ if __name__ == "__main__":
     with open("calendar.ics", "w", encoding="utf-8", newline="") as f:
         f.write(out)
     print(f"Wrote calendar.ics for years {START_YEAR} through {end_year}")
-    print(f"Wrote calendar.ics for full year {year}")
